@@ -10,7 +10,6 @@ Windows launcher for running `Claude CLI` Locally, OFFLINE on your own PC via lo
 - Launches `claude --model <selected-model>` with:
   - `ANTHROPIC_BASE_URL=http://localhost:11434`
   - `ANTHROPIC_AUTH_TOKEN=ollama`
-  - `ANTHROPIC_API_KEY=`
 
 [Download Latest Release (v1.0.0)](https://github.com/Gabrieliam42/Claude.Ollama.LLM/releases/download/v1.0.0/Claude.Ollama.LLM.exe)
 
